@@ -1,0 +1,299 @@
+:root{
+    --cl-Primary-Linear_gradient:hsl(237, 73%, 79%), hsl(238, 63%, 64%);
+    --cl-Neutral-Blue: hsl(240, 78%, 98%);
+    --cl-Neutral-medium-Gray : hsl(233, 13%, 49%);
+    --cl-Neutral-Gray : hsl(232, 13%, 33%);
+}
+*,*::before,*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-size: 15px;
+    font-family:"Montserrat",sans-serif;
+}
+.pricing-component{
+    max-width: 100%;
+    height: 100vh;
+    overflow: hidden scroll;
+    position: relative;
+    background-color: var(--cl-Neutral-Blue);
+}
+.bg-top,.bg-bottom{
+    position: absolute;
+}
+.bg-top{
+    right: 0;
+    z-index: 1;
+}
+.header{
+    display: flex;
+    padding-top:4.7rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.4rem;
+}
+.title{
+    font-size: 33px;
+    font-weight:700;
+}
+.title,.toggle-text{
+    color:hsl(233, 50%, 3%); 
+}
+.toggle-wrap{
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+.toggle-text{
+    font-size: 16px; 
+    font-weight: 650;
+}
+.toggle-btn{
+    height:30px;
+    width:60px;
+    border-radius: 30px;
+    background:linear-gradient(to right,var(--cl-Primary-Linear_gradient));
+    position: relative;
+    cursor: pointer;
+}
+.toggle-circle{
+    position: absolute;
+    right: 5px;
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    background-color: var(--cl-Neutral-Blue);
+    top: 50%;
+    transform: translateY(-50%);
+    transition:right 0.3s ease ;
+}
+.toggle-circle.add-annually{
+    right:31.4px;
+}
+.card{
+    margin-top: 6rem;
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 5rem;
+}
+.plan,.active-plan{
+    text-align: center;
+    width: 350px;
+}
+.plan{
+    background-color:white;
+    padding: 2.4rem;
+    height: 450px;
+}
+.plan:nth-child(1){
+    border-radius: 12px 0 0 12px;
+    box-shadow:-10px 10px 20px hsl(252, 8%, 88%);
+}
+.plan:nth-child(3){
+    border-radius: 0 12px 12px 0;
+    box-shadow: 10px 10px 20px hsl(252, 8%, 88%);
+}
+.active-plan{
+    background:linear-gradient(var(--cl-Primary-Linear_gradient));
+    font-weight: 700;
+    height: 500px;
+    border-radius: 12px;
+    box-shadow:0 0 30px hsl(225, 8%, 80%);
+    padding: 4rem 2.5rem;
+}
+.plan-title{
+    font-size: 18px;
+    font-weight: 750;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+}
+.plan .plan-title,
+.plan .plan-price{
+    color:hsl(233, 50%, 3%); 
+}
+.plan-price{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.dollor{
+    font-size: 40px;
+    font-weight: 700;
+}
+.price{
+    font-size:65px;
+    letter-spacing: 1px;
+    font-weight:700;
+}
+.active-plan .plan-title,
+.active-plan .plan-price,
+.active-plan .plan-text{
+    color: white;
+}
+.yearly-price{
+    display: none;
+}
+.monthly-price.anuuall{
+    display: none;
+}
+.yearly-price.anuually-price{
+    display: inline;
+}
+.plan_benefit-container{
+    margin: 2rem 0 2.3rem 0;
+}
+.plan_benefit-container .card-line{
+    border:1.5px solid hsl(231, 11%, 88%);   
+}
+.plan_benefit-container .active_card-line{
+    border:1.5px solid hsl(233, 17%, 80%);   
+}
+.plan-text{
+    /* font-size: 16px; */
+    font-weight: 700;
+    padding: 1rem 0;
+}
+.plan hr{
+    /* color: red; */
+}
+#btn{
+    width: 100%;
+    padding: 14px 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Montserrat";
+}
+.plan-button{
+    color: hsl(233, 50%, 3%);
+    background: linear-gradient(to right,var(--cl-Primary-Linear_gradient));
+    color: white;
+    transition: all 0.3s ease;
+    border: none;
+}
+.plan-button:hover{
+    background: transparent;
+    color:hsl(238, 63%, 64%);
+    border: 1px solid hsl(238, 63%, 64%);
+    transform: scale(1.02);
+}
+.active-btn{
+    color:hsl(238, 63%, 64%);
+    border: none;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+.active-btn:hover{
+    background-color:transparent;
+    color: white;
+    border: 1px solid white;
+    transform: scale(1.02);
+}
+.footer{
+    position: relative;
+}
+.bg-bottom{
+    left: 0;
+    bottom: 0;
+    z-index: 2;
+}
+.attribution {
+    font-size: 11px; 
+    text-align: center; 
+    padding-bottom: 2rem;
+    font-weight: 500;
+    color: #05c46b;
+}
+.attribution a { 
+    text-decoration: none;
+    color: #e84393;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+.attribution a:hover{
+    text-decoration: underline;
+    color: var(--cl-Neutral-medium-Gray);
+}
+
+@media screen and (max-width:1060px) {
+    .header{
+        position: relative;
+        z-index: 11;
+    }
+    .card{
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .active-plan{
+        height: 450px;
+        padding: 2.4rem;
+    }
+    .bg-bottom{
+        display: none;
+    }
+    .plan{
+        box-shadow: none;
+    }
+    .plan:nth-child(1),
+    .plan:nth-child(3),
+    .active-plan{
+        box-shadow:0 0 30px hsl(252, 8%, 88%);
+        border-radius:12px;
+    }
+}
+
+@media screen and (max-width:768px){
+    .bg-top{
+        right: -10rem;
+        top: -2rem;
+    }
+    .card{
+        padding-bottom: 2.5rem;
+    }
+    .attribution{
+        padding:0 4rem 1rem 4rem;
+    } 
+}
+
+@media screen and (max-width:426px) {
+    .bg-top{
+        right:-12.5rem;
+    }
+    .pricing-component{
+        padding-inline: 1.5rem;
+    }
+    .plan,.active-plan{
+        width: 100%;
+    }    
+}
+
+@media screen and (max-width:375px) {
+    .pricing-component{
+        padding-inline: 1rem;
+    }
+    .bg-top{
+        right: -13.5rem;
+    }
+    .price{
+        font-size: 50px;
+    }
+    .card{
+        gap: 1rem;
+    } 
+    .attribution{
+        padding-inline: 3rem;
+    } 
+}
+
+
+
